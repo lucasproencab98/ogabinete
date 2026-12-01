@@ -50,8 +50,8 @@
   },
   {
     "id": "caro-universo",
-    "tipo": "Carta",
-    "titulo": "Caro universo...",
+    "tipo": "Meditações",
+    "titulo": "Ao universo",
     "data": "2026-07-30",
     "resumo": "Um pedido dirigido ao universo, sobre trocar a busca por si mesmo pela aceitação de si mesmo.",
     "corpo": [
@@ -69,21 +69,34 @@
     ]
   },
   {
-    "id": "carta-ao-pai",
-    "tipo": "Carta",
-    "titulo": "Carta ao Pai",
+    "id": "ao-Pai",
+    "tipo": "Meditações",
+    "titulo": "Ao Grande Espírito",
     "data": "2026-07-30",
-    "resumo": "Uma oração de agradecimento e um pedido de amor próprio, dirigida a Deus.",
+    "resumo": "Uma oração de agradecimento e um pedido de amor próprio, dirigida ao Sopro Divino.",
     "corpo": [
-      "Senhor, Divindade inalcançável aos nossos sentidos humanos, nós não compreendemos sequer a Sua criação; quanto mais o Senhor e o Seu Amor.",
+      "Senhor(a), Divindade inalcançável aos nossos sentidos humanos, nós não compreendemos sequer a Sua criação; quanto mais o Senhor(a) e o Seu Amor.",
       "Através de um dos Seus Filhos, o mais amoroso e correto que caminhou sobre esta terra, pudemos conhecer uma fagulha do Seu amor pela criação. A partir disso, eu também posso hoje me esforçar para aprender e viver conforme os Seus valores, as Suas virtudes e a Sua verdade.",
-      "Se hoje, Pai, não sou o homem que desejo ser, graças ao Seu infinito amor por mim, posso continuar caminhando em direção a ele.",
-      "Comecei escrevendo esta carta para pedir algo ao Senhor, Pai, mas, diante de tudo, não consigo pedir nada. Tudo aquilo que o Senhor já me proporcionou é tanto, é muito mais do que acredito merecer.",
+      "Se hoje, Grande Espírito, não sou o homem que desejo ser, graças ao Seu infinito amor por mim, posso continuar caminhando em direção a ele.",
+      "Comecei escrevendo esta carta para pedir algo, mas, diante de tudo, não consigo pedir nada. Tudo aquilo que já me proporcionou é tanto, é muito mais do que acredito merecer.",
       "Nada tenho a pedir, meu Deus; tenho apenas a agradecer. Agradecer por me resgatar nos momentos de queda, de escuridão e de ignorância. Se ainda não sou o homem que desejo ser, isso é responsabilidade minha, por não ter caminhado tanto segundo a sua Lei.",
-      "Peço ao Senhor o Amor, Pai, mas não o Seu amor por mim; peço o amor de mim para comigo mesmo e de mim para o Senhor. Que esse amor que existe em mim possa transbordar, Pai.",
+      "Peço a ti o Amor, mas não o Seu amor por mim; peço o amor de mim para comigo mesmo e de mim para ti. Que esse amor que existe em mim possa transbordar.",
       "Que assim seja."
     ]
   },
+  {
+    "id": "Satanas",
+    "tipo": "Meditações",
+    "titulo": "A metáfora de Satanás",
+    "data": "2026-12-01",
+    "resumo": "Uma reflexão sobre a figura arquetípica de Satanás como projeção da sombra humana, dos vícios e dos instintos primitivos que ainda resistimos a integrar à consciência.",
+    "corpo": [
+      "A metáfora de Satanás é algo muito interessante. Visto como um ser esperto, conquistador e doce, que chega devagar e vai ganhando espaço. Mas, para o observador mais atento, se torna algo mais profundo: uma metáfora, uma tentativa de externalizar o que é interno.",
+      "Perceba: o que chega doce, devagar e vai conquistando para, no final, trazer a ruína? A resposta é muito fácil: a sombra, o vício, o instinto primitivo. Satanás é a nossa sombra interna — a dificuldade de nos gerenciarmos e de lidarmos com questões ainda obscuras (por escolha nossa) e pouco aceitas. Tão pouco aceitas a ponto de precisarmos personificá-las e externalizá-las como um inimigo mortal de Deus (a luz da consciência que habita em nós). Mas está dentro, muito dentro.",
+      "Cada ser que aqui caminha carrega seu \"Satanás\". Somos seres em estágio de desenvolvimento da consciência: desenvolvemos uma parte, mas o instinto animal ainda habita em nós com força. E, em vez de olhá-lo olho no olho, preferimos projetá-lo para fora, em uma tentativa desesperada de não nos reconhecer por completo. Tal qual um bebê que não reconhece a si, o adulto cresce e escolhe (consciente ou inconscientemente) reconhecer somente partes de si: o que é bom e luminoso é meu e sou eu; o que é \"ruim\" e sombrio se torna obra de \"Satanás\" maldoso e conquistador.",
+      "No final, Satanás é um aprendizado profundo, escondido sob a superfície dos entendimentos rasos. A grande maioria entende de forma literal, mas alguns têm a capacidade de entender mais do que somente a superfície."
+    ]
+  }
   {
   "id": "vai-e-vem",
   "tipo": "Prosa Poética",
